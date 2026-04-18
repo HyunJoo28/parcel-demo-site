@@ -1,0 +1,53 @@
+@use 'variables' as *;
+
+.page-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+}
+
+.card {
+  background: $color-white;
+  border-radius: 16px;
+  padding: 48px 64px;
+  text-align: center;
+  box-shadow: $shadow-card;
+
+  h1 {
+    font-size: 1.5rem;
+    color: $color-muted;
+    margin-bottom: 24px;
+  }
+
+  .count {
+    font-size: 5rem;
+    font-weight: bold;
+    color: $color-primary;
+    margin-bottom: 32px;
+    transition: color 0.2s;
+
+    &.negative { color: $color-danger; }
+  }
+
+  .buttons {
+    display: flex;
+    gap: 12px;
+
+    button {
+      padding: 12px 24px;
+      font-size: $font-size-base;
+      border: none;
+      border-radius: $border-radius;
+      cursor: pointer;
+      transition: transform 0.1s;
+
+      &:active { transform: scale(0.95); }
+    }
+
+    #decrease { background: #ffe3e3; color: $color-danger; }
+    #reset    { background: #e9ecef; color: #495057; }
+    #increase { background: #d3f9d8; color: $color-success; }
+  }
+}

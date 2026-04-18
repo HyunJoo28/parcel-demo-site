@@ -1,0 +1,16 @@
+@use 'variables' as *;
+
+footer {
+  height: $footer-height;
+  background: $color-white;
+  border-top: 1px solid #e9ecef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+
+  p {
+    font-size: 0.85rem;
+    color: $color-muted;
+  }
+}

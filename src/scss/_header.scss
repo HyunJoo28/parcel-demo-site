@@ -1,0 +1,37 @@
+@use 'variables' as *;
+
+header {
+  height: $header-height;
+  background: $color-white;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+
+  .logo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: $color-primary;
+  }
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+
+  a {
+    padding: 6px 14px;
+    border-radius: $border-radius;
+    font-size: 0.9rem;
+    color: $color-muted;
+    transition: background 0.15s, color 0.15s;
+
+    &:hover,
+    &.active {
+      background: $color-bg;
+      color: $color-primary;
+      font-weight: 600;
+    }
+  }
+}
